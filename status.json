@@ -1,0 +1,24 @@
+{
+ "fetched_at": "2026-12-16T17:00",
+ "note": "신청건수: LH 공고 페이지의 현재 인터넷 청약신청자 현황(주택군 단위)",
+ "anns": {
+  "LH26Q4_YOUTH": {
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021160&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "groups": {},
+   "total": {
+    "supply": 0,
+    "recruit": 0,
+    "apply": 0
+   }
+  },
+  "LH26Q4_DORM": {
+   "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021163&ccrCnntSysDsCd=03&uppAisTpCd=13&aisTpCd=26&mi=1026",
+   "groups": {},
+   "total": {
+    "supply": 0,
+    "recruit": 0,
+    "apply": 0
+   }
+  }
+ }
+}
